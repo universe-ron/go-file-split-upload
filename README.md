@@ -4,9 +4,9 @@
 
 ## 功能
 
-1. **split10.go**：將檔案切成 10 片，大小自動計算  
-2. **upload10.go**：使用 `0g-storage-client` 上傳每片  
-3. **download_merge10.go**：下載切片並合併成原始檔案  
+1. **split.go**：將檔案切成 10 片，大小自動計算  
+2. **upload.go**：使用 `0g-storage-client` 上傳每片  
+3. **download.go merge.go**：下載切片並合併成原始檔案  
 
 ## 使用方法
 
