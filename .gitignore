@@ -1,0 +1,13 @@
+# Go build outputs
+/bin/
+/pkg/
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore large test files
+input.bin
+part_*.bin
+downloaded_*.bin
+merged_output.bin
